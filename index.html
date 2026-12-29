@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jeremiah Rogers | IT Support &amp; Cybersecurity Student</title>
-  <meta name="description" content="Jeremiah Rogers: combat veteran with an Active Secret clearance moving into IT support. Studying for CompTIA A+ and Security+ (Jan 2027). Inland Empire, CA.">
+  <title>Jeremiah Rogers | IT Support &amp; Service Desk | Oak Glen Tech Solutions</title>
+  <meta name="description" content="Jeremiah Rogers is a Marine Corps combat veteran and founder of Oak Glen Tech Solutions, seeking remote IT support, service desk, and SOC analyst roles. View his networking, home lab, and security assessment projects.">
   <meta name="theme-color" content="#1F2A44">
-  <meta property="og:title" content="Jeremiah Rogers | IT Support &amp; Cybersecurity Student">
-  <meta property="og:description" content="Combat veteran with an Active Secret clearance moving into IT support. Home lab, virtualization, help-desk guides, and CTF projects.">
+  <meta property="og:title" content="Jeremiah Rogers | IT Support &amp; Service Desk | Oak Glen Tech Solutions">
+  <meta property="og:description" content="Jeremiah Rogers is a Marine Corps combat veteran and founder of Oak Glen Tech Solutions, seeking remote IT support, service desk, and SOC analyst roles. View his networking, home lab, and security assessment projects.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jerogers8789.github.io/Personal_Portfolio/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -31,14 +31,14 @@
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap">
-        <p class="eyebrow">Inland Empire, CA</p>
+        <p class="eyebrow">Yucaipa, CA · Open to remote work</p>
         <h1 id="hero-title">Jeremiah Rogers</h1>
-        <p class="role">IT Support &amp; Cybersecurity Student</p>
-        <p class="pitch">Combat veteran with an Active Secret clearance moving into IT support, studying for CompTIA A+ and Security+ (Jan 2027).</p>
+        <p class="role">IT Support &amp; Service Desk | Founder, Oak Glen Tech Solutions</p>
+        <p class="pitch">I'm a Marine Corps combat veteran seeking remote IT support, service desk, and entry-level SOC analyst roles. I troubleshoot computers and networks, build my own IT tools, and document the fixes. I'm also interested in associate product manager, technical program manager, and solutions engineer work.</p>
         <ul class="hero-links" aria-label="Contact links">
-          <li><a class="btn btn-primary" href="https://www.linkedin.com/in/jeremiah-rogers-58221838b" rel="noopener">LinkedIn</a></li>
-          <li><a class="btn" href="https://github.com/jerogers8789" rel="noopener">GitHub</a></li>
-          <li><a class="btn" href="mailto:je.rogers8789@gmail.com">Email me</a></li>
+          <li><a class="btn btn-primary" href="https://www.linkedin.com/in/jeremiah-rogers-58221838b" rel="noopener">Contact me on LinkedIn</a></li>
+          <li><a class="btn" href="https://oakglentech.com/#contact" rel="noopener">Request a business IT consult</a></li>
+          <li><a class="btn" href="https://oakglentech.com/#contact" rel="noopener">Request a toolkit demo</a></li>
         </ul>
       </div>
     </section>
@@ -46,43 +46,46 @@
     <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="wrap">
         <h2 id="projects-title">Projects</h2>
-        <p class="section-lead">Hands-on IT and security work from my home lab and coursework.</p>
+        <p class="section-lead">Current work from my home network, home lab, and Oak Glen Tech Solutions.</p>
         <div class="grid">
+          <article class="card">
+            <h3>Home Network on OPNsense &amp; Proxmox</h3>
+            <p>Run my home internet through an OPNsense firewall on Proxmox. OPNsense now handles DNS filtering with Unbound blocklists; Pi-hole was the earlier setup. Documented the cutover, DNS filtering, backups, and troubleshooting.</p>
+            <ul class="tags" aria-label="Technologies"><li>OPNsense</li><li>Proxmox</li><li>Unbound</li><li>DNS</li></ul>
+            <p class="status"><a href="https://github.com/jerogers8789/homelab-opnsense-proxmox" rel="noopener">Read the home network write-up</a></p>
+          </article>
+          <article class="card">
+            <h3>Sample Security Assessment Report</h3>
+            <p>See a fictional assessment for a small office, with ranked findings, recommended fixes, and a re-scan.</p>
+            <ul class="tags" aria-label="Technologies"><li>Security assessment</li><li>Technical writing</li><li>Small business</li></ul>
+            <p class="status"><a href="https://github.com/jerogers8789/sample-security-assessment-report" rel="noopener">Read the sample report</a></p>
+          </article>
+          <article class="card">
+            <h3>Active Directory Home Lab</h3>
+            <p>Building an isolated Windows domain to practice password resets, account unlocks, and Group Policy, recorded in ServiceNow-style practice tickets. In progress, Dec 2026.</p>
+            <ul class="tags" aria-label="Technologies"><li>Active Directory</li><li>Windows Server</li><li>Group Policy</li><li>Proxmox</li></ul>
+            <p class="status"><a href="https://github.com/jerogers8789/ad-home-lab" rel="noopener">View the lab plan</a></p>
+          </article>
+          <article class="card">
+            <h3>Private Client Toolkits</h3>
+            <p>Built PowerShell and Bash tools for security assessments, system health checks, and encrypted backups with restore testing. The code is private. Demo on request.</p>
+            <ul class="tags" aria-label="Technologies"><li>PowerShell</li><li>Bash</li><li>Backups</li></ul>
+            <p class="status"><a href="https://oakglentech.com/#contact" rel="noopener">Request a toolkit demo</a></p>
+          </article>
           <article class="card">
             <h3>Virtualization Lab</h3>
             <p>Built a Kali Linux VM on a new Windows 11 laptop. Checked BIOS virtualization, fixed a missing runtime, and hardened the VM with patching, file permissions, and port audits. Used snapshots for safe rollback and documented every step.</p>
             <ul class="tags" aria-label="Technologies"><li>VirtualBox</li><li>Kali Linux</li><li>Windows 11</li></ul>
-            <p class="status">Repo coming soon</p>
           </article>
           <article class="card">
             <h3>Home Lab &amp; System Inventory Tool</h3>
             <p>Turned a wiped laptop into a VMware lab and wrote a Python tool that inventories OS, CPU, RAM, disk, and network details into timestamped reports.</p>
             <ul class="tags" aria-label="Technologies"><li>Python</li><li>psutil</li><li>VMware</li><li>Kali Linux</li></ul>
-            <p class="status">Repo coming soon</p>
           </article>
           <article class="card">
             <h3>Help-Desk Guide &amp; Cybersecurity Projects Guide</h3>
             <p>A 64-page guide to the root causes and fixes for the 10 most common IT tickets, plus a 29-page Cybersecurity Projects Guide.</p>
             <ul class="tags" aria-label="Technologies"><li>Technical writing</li><li>Troubleshooting</li><li>Security</li></ul>
-            <p class="status">Repo coming soon</p>
-          </article>
-          <article class="card">
-            <h3>CTF Challenges</h3>
-            <p>Completed 4 capture-the-flag challenges covering Linux and SSH, Git, password hash cracking, and scripting with netcat.</p>
-            <ul class="tags" aria-label="Technologies"><li>Linux</li><li>SSH</li><li>Git</li><li>netcat</li></ul>
-            <p class="status">Write-ups coming soon</p>
-          </article>
-          <article class="card">
-            <h3>Password Generator &amp; Encryption Tool</h3>
-            <p>A command-line tool that generates passwords with a cryptographically secure random number generator and encrypts them with AES-256-CBC, with input validation. Decryption and environment-variable secrets are coming next.</p>
-            <ul class="tags" aria-label="Technologies"><li>Node.js</li><li>crypto</li><li>AES-256</li></ul>
-            <p class="status">Repo coming soon</p>
-          </article>
-          <article class="card">
-            <h3>Casio fx-CG50 Toolkit</h3>
-            <p>Set up the fxSDK toolchain in Docker on WSL to build a native add-in for the fx-CG50 graphing calculator, and ran Python scripts on the device.</p>
-            <ul class="tags" aria-label="Technologies"><li>fxSDK</li><li>Docker</li><li>WSL</li><li>Python</li></ul>
-            <p class="status">Repo coming soon</p>
           </article>
         </div>
       </div>
@@ -98,11 +101,11 @@
           </div>
           <div class="skill-group">
             <h3>Support</h3>
-            <ul class="tags"><li>Troubleshooting</li><li>Ticketing</li><li>ServiceNow concepts</li><li>Escalation</li><li>Asset &amp; inventory tracking</li><li>Customer service</li></ul>
+            <ul class="tags"><li>Troubleshooting</li><li>Ticketing</li><li>ServiceNow (learning)</li><li>Escalation</li><li>Asset &amp; inventory tracking</li><li>Customer service</li></ul>
           </div>
           <div class="skill-group">
             <h3>Network &amp; Security</h3>
-            <ul class="tags"><li>Wi-Fi / VPN</li><li>SSH</li><li>NAT</li><li>Port checks</li><li>Patching</li><li>File permissions</li><li>Encryption</li><li>Password security</li></ul>
+            <ul class="tags"><li>Wi-Fi / VPN</li><li>SSH</li><li>NAT</li><li>Port checks</li><li>Patching</li><li>File permissions</li><li>Encryption</li><li>Password security</li><li>Active Directory (home lab)</li></ul>
           </div>
           <div class="skill-group">
             <h3>Scripting &amp; Tools</h3>
@@ -118,7 +121,7 @@
         <ul class="timeline">
           <li>
             <h3>The University of Texas at San Antonio</h3>
-            <p>BBA, Cybersecurity <span class="muted">· In progress</span></p>
+            <p>BBA, Cybersecurity <span class="muted">· Expected 2028</span></p>
           </li>
           <li>
             <h3>The University of Texas at San Antonio</h3>
@@ -126,7 +129,7 @@
           </li>
           <li>
             <h3>CompTIA A+ and Security+</h3>
-            <p>Expected <span class="muted">· Jan 2027</span></p>
+            <p>Testing January 2027</p>
           </li>
         </ul>
       </div>
@@ -148,10 +151,12 @@
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
         <h2 id="contact-title">Get in touch</h2>
-        <p class="section-lead">Open to entry-level IT support, help desk, and desktop support roles in the Inland Empire and Orange County.</p>
-        <ul class="hero-links">
-          <li><a class="btn btn-primary" href="mailto:je.rogers8789@gmail.com">je.rogers8789@gmail.com</a></li>
-          <li><a class="btn" href="https://www.linkedin.com/in/jeremiah-rogers-58221838b" rel="noopener">LinkedIn</a></li>
+        <p><strong>For recruiters:</strong> I'm looking for remote IT support, service desk, and entry-level SOC analyst roles. I'm also open to associate product manager, technical program manager, and solutions engineer roles. <a href="https://www.linkedin.com/in/jeremiah-rogers-58221838b" rel="noopener">Message me on LinkedIn</a>.</p>
+        <p><strong>For small businesses:</strong> Oak Glen Tech Solutions is a USMC Disabled Veteran-Owned IT and cybersecurity business in Yucaipa, CA, founded November 2026 (CA SB/DVBE #2057600). I provide local IT support and security assessments for small businesses in the Inland Empire. <a href="https://oakglentech.com/#contact" rel="noopener">Book a free consult</a>.</p>
+        <p><strong>For a toolkit walkthrough:</strong> The client toolkits stay private. <a href="https://oakglentech.com/#contact" rel="noopener">Request a toolkit demo</a>.</p>
+        <ul class="hero-links" aria-label="Contact links">
+          <li><a class="btn btn-primary" href="https://www.linkedin.com/in/jeremiah-rogers-58221838b" rel="noopener">LinkedIn</a></li>
+          <li><a class="btn" href="https://oakglentech.com/#contact" rel="noopener">Oak Glen Tech Solutions</a></li>
           <li><a class="btn" href="https://github.com/jerogers8789" rel="noopener">GitHub</a></li>
         </ul>
       </div>
